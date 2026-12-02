@@ -1,0 +1,10 @@
+node_modules
+dist
+data
+xmail-data
+.tmp-data
+.git
+.gitignore
+*.log
+README.md
+install.sh
